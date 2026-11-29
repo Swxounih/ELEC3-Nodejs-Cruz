@@ -1,3 +1,17 @@
+// Create a project folder named n1-setup. 
+// 1. Verify your installation by running node -v and npm -v. Take a screenshot. 
+// 2. Initialize the project with npm init and fill in the name, version, description, entry point, and 
+// author (your name). 
+// 3. Install at least two npm packages with npm install. Install at least one as a regular 
+// dependency and one as a development dependency (for example nodemon using npm install 
+// D nodemon). 
+// 4. Add a start script to package.json and create an index.js that prints a message with your 
+// name. Run it using npm start. 
+// 5. In a file named N1_answers (PDF or DOCX), explain in your own words the purpose of these 
+// package.json fields: name, version, description, main, scripts, dependencies, 
+// devDependencies. Also answer: What is the node_modules folder, and why is it not included 
+// when you submit or share a project?
+
 const express = require("express");
 
 const app = express();

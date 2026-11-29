@@ -6,4 +6,5 @@ module.exports = {
     formatResult
 }; 
 
+// The Addition of 12 and 8 is 20
 
