@@ -1,3 +1,8 @@
+// Armel Meinard Y. Cruz
+// IV-BSIT-B
+// Activity N2 - Calculator
+// 11/29/2026
+
 // Create a project folder named n2-calculator with a calculator split across separate modules. 
 // 1. Create at least two custom modules: operations.js (add, subtract, multiply, divide, average) 
 // and formatter.js (a function that formats a result for display, such as 12 + 8 = 20). 

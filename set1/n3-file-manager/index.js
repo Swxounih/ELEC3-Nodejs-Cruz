@@ -1,3 +1,8 @@
+// Armel Meinard Y. Cruz
+// IV-BSIT-B
+// Activity N3 - File Manager
+// 11/29/2026
+
 // create a project folder named n3-file-manager with a program that can create, read, update, and 
 // delete text files. 
 // 1. All files must be stored in a subfolder named files. Build every file path with path.join() — do 

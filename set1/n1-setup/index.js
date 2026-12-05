@@ -1,3 +1,8 @@
+// Armel Meinard Y. Cruz
+// IV-BSIT-B
+// Activity N1 - Setup
+// 11/29/2026
+
 // Create a project folder named n1-setup. 
 // 1. Verify your installation by running node -v and npm -v. Take a screenshot. 
 // 2. Initialize the project with npm init and fill in the name, version, description, entry point, and 
